@@ -7,29 +7,73 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A1000001201D3A4500000001 /* AIVibeCommandCenterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001201D3A4500000011; };
-		A1000001201D3A4500000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001201D3A4500000012; };
-		A1000001201D3A4500000003 /* Command.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001201D3A4500000013; };
-		A1000001201D3A4500000004 /* CommandButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001201D3A4500000014; };
-		A1000001201D3A4500000005 /* StatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001201D3A4500000015; };
-		A1000001201D3A4500000006 /* TerminalLauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000001201D3A4500000016; };
-		A1000001201D3A4500000007 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1000001201D3A4500000017; };
+		8A1B2C3D00000001 /* AIVibeCommandCenterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000101 /* AIVibeCommandCenterApp.swift */; };
+		8A1B2C3D00000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000102 /* ContentView.swift */; };
+		8A1B2C3D00000003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000103 /* Assets.xcassets */; };
+		8A1B2C3D00000011 /* Command.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000111 /* Command.swift */; };
+		8A1B2C3D00000012 /* Project.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000112 /* Project.swift */; };
+		8A1B2C3D00000013 /* Agent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000113 /* Agent.swift */; };
+		8A1B2C3D00000014 /* Task.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000114 /* Task.swift */; };
+		8A1B2C3D00000015 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000115 /* Note.swift */; };
+		8A1B2C3D00000016 /* HomebrewPackage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000116 /* HomebrewPackage.swift */; };
+		8A1B2C3D00000021 /* CommandButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000121 /* CommandButton.swift */; };
+		8A1B2C3D00000022 /* StatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000122 /* StatusView.swift */; };
+		8A1B2C3D00000023 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000123 /* DashboardView.swift */; };
+		8A1B2C3D00000024 /* ProjectListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000124 /* ProjectListView.swift */; };
+		8A1B2C3D00000025 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000125 /* SidebarView.swift */; };
+		8A1B2C3D00000026 /* CommandsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000126 /* CommandsView.swift */; };
+		8A1B2C3D00000027 /* HomebrewPackagesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000127 /* HomebrewPackagesView.swift */; };
+		8A1B2C3D00000028 /* PackageRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000128 /* PackageRowView.swift */; };
+		8A1B2C3D00000029 /* TerminalGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000129 /* TerminalGridView.swift */; };
+		8A1B2C3D0000002A /* AgentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D0000012A /* AgentDetailView.swift */; };
+		8A1B2C3D0000002B /* ActivityLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D0000012B /* ActivityLogView.swift */; };
+		8A1B2C3D00000031 /* TerminalLauncher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000131 /* TerminalLauncher.swift */; };
+		8A1B2C3D00000032 /* DatabaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000132 /* DatabaseService.swift */; };
+		8A1B2C3D00000033 /* AgentOrchestrator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000133 /* AgentOrchestrator.swift */; };
+		8A1B2C3D00000034 /* HomebrewService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000134 /* HomebrewService.swift */; };
+		8A1B2C3D00000035 /* TerminalManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000135 /* TerminalManager.swift */; };
+		8A1B2C3D00000036 /* AgentExecutor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000136 /* AgentExecutor.swift */; };
+		8A1B2C3D00000037 /* VoiceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000137 /* VoiceService.swift */; };
+		8A1B2C3D00000038 /* ProjectTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000138 /* ProjectTemplates.swift */; };
+		8A1B2C3D00000039 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A1B2C3D00000139 /* NotificationService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		A1000001201D3A4500000010 /* AIVibeCommandCenter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AIVibeCommandCenter.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		A1000001201D3A4500000011 /* AIVibeCommandCenterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIVibeCommandCenterApp.swift; sourceTree = "<group>"; };
-		A1000001201D3A4500000012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		A1000001201D3A4500000013 /* Command.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Command.swift; sourceTree = "<group>"; };
-		A1000001201D3A4500000014 /* CommandButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandButton.swift; sourceTree = "<group>"; };
-		A1000001201D3A4500000015 /* StatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusView.swift; sourceTree = "<group>"; };
-		A1000001201D3A4500000016 /* TerminalLauncher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalLauncher.swift; sourceTree = "<group>"; };
-		A1000001201D3A4500000017 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A1000001201D3A4500000018 /* AIVibeCommandCenter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AIVibeCommandCenter.entitlements; sourceTree = "<group>"; };
+		8A1B2C3D00000100 /* AIVibeCommandCenter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AIVibeCommandCenter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A1B2C3D00000101 /* AIVibeCommandCenterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIVibeCommandCenterApp.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000102 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000103 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8A1B2C3D00000104 /* AIVibeCommandCenter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AIVibeCommandCenter.entitlements; sourceTree = "<group>"; };
+		8A1B2C3D00000111 /* Command.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Command.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000112 /* Project.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000113 /* Agent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Agent.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000114 /* Task.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Task.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000115 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000116 /* HomebrewPackage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomebrewPackage.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000121 /* CommandButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandButton.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000122 /* StatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000123 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000124 /* ProjectListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectListView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000125 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000126 /* CommandsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandsView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000127 /* HomebrewPackagesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomebrewPackagesView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000128 /* PackageRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PackageRowView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000129 /* TerminalGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalGridView.swift; sourceTree = "<group>"; };
+		8A1B2C3D0000012A /* AgentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentDetailView.swift; sourceTree = "<group>"; };
+		8A1B2C3D0000012B /* ActivityLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityLogView.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000131 /* TerminalLauncher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalLauncher.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000132 /* DatabaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DatabaseService.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000133 /* AgentOrchestrator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentOrchestrator.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000134 /* HomebrewService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomebrewService.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000135 /* TerminalManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TerminalManager.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000136 /* AgentExecutor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentExecutor.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000137 /* VoiceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceService.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000138 /* ProjectTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectTemplates.swift; sourceTree = "<group>"; };
+		8A1B2C3D00000139 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		A1000001201D3A450000000D /* Frameworks */ = {
+		8A1B2C3D00000200 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -39,71 +83,93 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		A1000001201D3A4500000020 = {
+		8A1B2C3D00000300 = {
 			isa = PBXGroup;
 			children = (
-				A1000001201D3A4500000021 /* AIVibeCommandCenter */,
-				A1000001201D3A4500000030 /* Products */,
+				8A1B2C3D00000301 /* AIVibeCommandCenter */,
+				8A1B2C3D00000302 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		A1000001201D3A4500000021 /* AIVibeCommandCenter */ = {
+		8A1B2C3D00000301 /* AIVibeCommandCenter */ = {
 			isa = PBXGroup;
 			children = (
-				A1000001201D3A4500000011 /* AIVibeCommandCenterApp.swift */,
-				A1000001201D3A4500000012 /* ContentView.swift */,
-				A1000001201D3A4500000022 /* Models */,
-				A1000001201D3A4500000023 /* Views */,
-				A1000001201D3A4500000024 /* Services */,
-				A1000001201D3A4500000017 /* Assets.xcassets */,
-				A1000001201D3A4500000018 /* AIVibeCommandCenter.entitlements */,
+				8A1B2C3D00000101 /* AIVibeCommandCenterApp.swift */,
+				8A1B2C3D00000102 /* ContentView.swift */,
+				8A1B2C3D00000310 /* Models */,
+				8A1B2C3D00000320 /* Views */,
+				8A1B2C3D00000330 /* Services */,
+				8A1B2C3D00000103 /* Assets.xcassets */,
+				8A1B2C3D00000104 /* AIVibeCommandCenter.entitlements */,
 			);
 			path = AIVibeCommandCenter;
 			sourceTree = "<group>";
 		};
-		A1000001201D3A4500000022 /* Models */ = {
+		8A1B2C3D00000302 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A1000001201D3A4500000013 /* Command.swift */,
+				8A1B2C3D00000100 /* AIVibeCommandCenter.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8A1B2C3D00000310 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8A1B2C3D00000111 /* Command.swift */,
+				8A1B2C3D00000112 /* Project.swift */,
+				8A1B2C3D00000113 /* Agent.swift */,
+				8A1B2C3D00000114 /* Task.swift */,
+				8A1B2C3D00000115 /* Note.swift */,
+				8A1B2C3D00000116 /* HomebrewPackage.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
 		};
-		A1000001201D3A4500000023 /* Views */ = {
+		8A1B2C3D00000320 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				A1000001201D3A4500000014 /* CommandButton.swift */,
-				A1000001201D3A4500000015 /* StatusView.swift */,
+				8A1B2C3D00000121 /* CommandButton.swift */,
+				8A1B2C3D00000122 /* StatusView.swift */,
+				8A1B2C3D00000123 /* DashboardView.swift */,
+				8A1B2C3D00000124 /* ProjectListView.swift */,
+				8A1B2C3D00000125 /* SidebarView.swift */,
+				8A1B2C3D00000126 /* CommandsView.swift */,
+				8A1B2C3D00000127 /* HomebrewPackagesView.swift */,
+				8A1B2C3D00000128 /* PackageRowView.swift */,
+				8A1B2C3D00000129 /* TerminalGridView.swift */,
+				8A1B2C3D0000012A /* AgentDetailView.swift */,
+				8A1B2C3D0000012B /* ActivityLogView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
 		};
-		A1000001201D3A4500000024 /* Services */ = {
+		8A1B2C3D00000330 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				A1000001201D3A4500000016 /* TerminalLauncher.swift */,
+				8A1B2C3D00000131 /* TerminalLauncher.swift */,
+				8A1B2C3D00000132 /* DatabaseService.swift */,
+				8A1B2C3D00000133 /* AgentOrchestrator.swift */,
+				8A1B2C3D00000134 /* HomebrewService.swift */,
+				8A1B2C3D00000135 /* TerminalManager.swift */,
+				8A1B2C3D00000136 /* AgentExecutor.swift */,
+				8A1B2C3D00000137 /* VoiceService.swift */,
+				8A1B2C3D00000138 /* ProjectTemplates.swift */,
+				8A1B2C3D00000139 /* NotificationService.swift */,
 			);
 			path = Services;
-			sourceTree = "<group>";
-		};
-		A1000001201D3A4500000030 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				A1000001201D3A4500000010 /* AIVibeCommandCenter.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A1000001201D3A450000000F /* AIVibeCommandCenter */ = {
+		8A1B2C3D00000400 /* AIVibeCommandCenter */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A1000001201D3A4500000040 /* Build configuration list for PBXNativeTarget "AIVibeCommandCenter" */;
+			buildConfigurationList = 8A1B2C3D00000600 /* Build configuration list for PBXNativeTarget "AIVibeCommandCenter" */;
 			buildPhases = (
-				A1000001201D3A450000000C /* Sources */,
-				A1000001201D3A450000000D /* Frameworks */,
-				A1000001201D3A450000000E /* Resources */,
+				8A1B2C3D00000401 /* Sources */,
+				8A1B2C3D00000200 /* Frameworks */,
+				8A1B2C3D00000402 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -111,25 +177,25 @@
 			);
 			name = AIVibeCommandCenter;
 			productName = AIVibeCommandCenter;
-			productReference = A1000001201D3A4500000010 /* AIVibeCommandCenter.app */;
+			productReference = 8A1B2C3D00000100 /* AIVibeCommandCenter.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		A1000001201D3A4500000001 /* Project object */ = {
+		8A1B2C3D00000500 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					A1000001201D3A450000000F = {
+					8A1B2C3D00000400 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = A1000001201D3A4500000050 /* Build configuration list for PBXProject "AIVibeCommandCenter" */;
+			buildConfigurationList = 8A1B2C3D00000700 /* Build configuration list for PBXProject "AIVibeCommandCenter" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -137,45 +203,67 @@
 				en,
 				Base,
 			);
-			mainGroup = A1000001201D3A4500000020;
-			productRefGroup = A1000001201D3A4500000030 /* Products */;
+			mainGroup = 8A1B2C3D00000300;
+			productRefGroup = 8A1B2C3D00000302 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A1000001201D3A450000000F /* AIVibeCommandCenter */,
+				8A1B2C3D00000400 /* AIVibeCommandCenter */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		A1000001201D3A450000000E /* Resources */ = {
+		8A1B2C3D00000402 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1000001201D3A4500000007 /* Assets.xcassets in Resources */,
+				8A1B2C3D00000003 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		A1000001201D3A450000000C /* Sources */ = {
+		8A1B2C3D00000401 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A1000001201D3A4500000001 /* AIVibeCommandCenterApp.swift in Sources */,
-				A1000001201D3A4500000002 /* ContentView.swift in Sources */,
-				A1000001201D3A4500000003 /* Command.swift in Sources */,
-				A1000001201D3A4500000004 /* CommandButton.swift in Sources */,
-				A1000001201D3A4500000005 /* StatusView.swift in Sources */,
-				A1000001201D3A4500000006 /* TerminalLauncher.swift in Sources */,
+				8A1B2C3D00000001 /* AIVibeCommandCenterApp.swift in Sources */,
+				8A1B2C3D00000002 /* ContentView.swift in Sources */,
+				8A1B2C3D00000011 /* Command.swift in Sources */,
+				8A1B2C3D00000012 /* Project.swift in Sources */,
+				8A1B2C3D00000013 /* Agent.swift in Sources */,
+				8A1B2C3D00000014 /* Task.swift in Sources */,
+				8A1B2C3D00000015 /* Note.swift in Sources */,
+				8A1B2C3D00000016 /* HomebrewPackage.swift in Sources */,
+				8A1B2C3D00000021 /* CommandButton.swift in Sources */,
+				8A1B2C3D00000022 /* StatusView.swift in Sources */,
+				8A1B2C3D00000023 /* DashboardView.swift in Sources */,
+				8A1B2C3D00000024 /* ProjectListView.swift in Sources */,
+				8A1B2C3D00000025 /* SidebarView.swift in Sources */,
+				8A1B2C3D00000026 /* CommandsView.swift in Sources */,
+				8A1B2C3D00000027 /* HomebrewPackagesView.swift in Sources */,
+				8A1B2C3D00000028 /* PackageRowView.swift in Sources */,
+				8A1B2C3D00000029 /* TerminalGridView.swift in Sources */,
+				8A1B2C3D0000002A /* AgentDetailView.swift in Sources */,
+				8A1B2C3D0000002B /* ActivityLogView.swift in Sources */,
+				8A1B2C3D00000031 /* TerminalLauncher.swift in Sources */,
+				8A1B2C3D00000032 /* DatabaseService.swift in Sources */,
+				8A1B2C3D00000033 /* AgentOrchestrator.swift in Sources */,
+				8A1B2C3D00000034 /* HomebrewService.swift in Sources */,
+				8A1B2C3D00000035 /* TerminalManager.swift in Sources */,
+				8A1B2C3D00000036 /* AgentExecutor.swift in Sources */,
+				8A1B2C3D00000037 /* VoiceService.swift in Sources */,
+				8A1B2C3D00000038 /* ProjectTemplates.swift in Sources */,
+				8A1B2C3D00000039 /* NotificationService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		A1000001201D3A4500000041 /* Debug */ = {
+		8A1B2C3D00000601 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -189,11 +277,13 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSAppleEventsUsageDescription = "This app needs to control Ghostty terminal to launch commands.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app uses the microphone for voice commands.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app uses speech recognition for voice commands.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.aivibes.commandcenter;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -202,7 +292,7 @@
 			};
 			name = Debug;
 		};
-		A1000001201D3A4500000042 /* Release */ = {
+		8A1B2C3D00000602 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -216,11 +306,13 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSAppleEventsUsageDescription = "This app needs to control Ghostty terminal to launch commands.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app uses the microphone for voice commands.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "This app uses speech recognition for voice commands.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.aivibes.commandcenter;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -229,7 +321,7 @@
 			};
 			name = Release;
 		};
-		A1000001201D3A4500000051 /* Debug */ = {
+		8A1B2C3D00000701 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -282,7 +374,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -292,7 +384,7 @@
 			};
 			name = Debug;
 		};
-		A1000001201D3A4500000052 /* Release */ = {
+		8A1B2C3D00000702 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -339,7 +431,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
@@ -350,25 +442,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A1000001201D3A4500000040 /* Build configuration list for PBXNativeTarget "AIVibeCommandCenter" */ = {
+		8A1B2C3D00000600 /* Build configuration list for PBXNativeTarget "AIVibeCommandCenter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A1000001201D3A4500000041 /* Debug */,
-				A1000001201D3A4500000042 /* Release */,
+				8A1B2C3D00000601 /* Debug */,
+				8A1B2C3D00000602 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A1000001201D3A4500000050 /* Build configuration list for PBXProject "AIVibeCommandCenter" */ = {
+		8A1B2C3D00000700 /* Build configuration list for PBXProject "AIVibeCommandCenter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				A1000001201D3A4500000051 /* Debug */,
-				A1000001201D3A4500000052 /* Release */,
+				8A1B2C3D00000701 /* Debug */,
+				8A1B2C3D00000702 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = A1000001201D3A4500000001 /* Project object */;
+	rootObject = 8A1B2C3D00000500 /* Project object */;
 }

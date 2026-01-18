@@ -32,6 +32,9 @@ struct ContentView: View {
         case .agents:
             AgentsView()
 
+        case .organization:
+            OrgChartView()
+
         case .notes:
             NotesView()
 
@@ -40,6 +43,9 @@ struct ContentView: View {
 
         case .homebrew:
             HomebrewPackagesView()
+
+        case .browser:
+            BrowserAutomationView()
 
         case .settings:
             SettingsView()
@@ -434,6 +440,148 @@ struct SettingsView: View {
         }
         .formStyle(.grouped)
         .navigationTitle("Settings")
+    }
+}
+
+// MARK: - Org Chart View (Placeholder)
+
+struct OrgChartView: View {
+    @ObservedObject var agentRegistry = AgentRegistry.shared
+
+    var body: some View {
+        VStack(spacing: 20) {
+            Text("Agent Organization")
+                .font(.largeTitle)
+                .fontWeight(.bold)
+
+            Text("Visual hierarchy of AI agents")
+                .font(.subheadline)
+                .foregroundColor(.secondary)
+
+            // Simple org chart visualization
+            VStack(spacing: 40) {
+                // Lead Agent at top
+                AgentOrgNode(agentType: .lead)
+
+                HStack(spacing: 60) {
+                    // Supporting agents
+                    AgentOrgNode(agentType: .qa)
+                    AgentOrgNode(agentType: .security)
+                    AgentOrgNode(agentType: .devops)
+                    AgentOrgNode(agentType: .documentation)
+                }
+            }
+            .padding()
+
+            Spacer()
+        }
+        .padding()
+        .background(Color(NSColor.windowBackgroundColor))
+    }
+}
+
+struct AgentOrgNode: View {
+    let agentType: AgentType
+
+    var body: some View {
+        VStack(spacing: 8) {
+            ZStack {
+                Circle()
+                    .fill(agentColor.opacity(0.2))
+                    .frame(width: 60, height: 60)
+
+                Image(systemName: agentType.icon)
+                    .font(.title)
+                    .foregroundColor(agentColor)
+            }
+
+            Text(agentType.shortName)
+                .font(.caption)
+                .fontWeight(.medium)
+        }
+    }
+
+    private var agentColor: Color {
+        switch agentType.color {
+        case "purple": return .purple
+        case "blue": return .blue
+        case "red": return .red
+        case "orange": return .orange
+        case "green": return .green
+        default: return .gray
+        }
+    }
+}
+
+// MARK: - Browser Automation View (Placeholder)
+
+struct BrowserAutomationView: View {
+    @State private var targetURL = ""
+    @State private var isAutomating = false
+
+    var body: some View {
+        VStack(spacing: 20) {
+            // Header
+            HStack {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("Browser Automation")
+                        .font(.largeTitle)
+                        .fontWeight(.bold)
+
+                    Text("Automate web interactions and scraping")
+                        .font(.subheadline)
+                        .foregroundColor(.secondary)
+                }
+
+                Spacer()
+            }
+            .padding()
+
+            Divider()
+
+            // URL Input
+            HStack {
+                TextField("Enter URL to automate...", text: $targetURL)
+                    .textFieldStyle(.roundedBorder)
+
+                Button(action: startAutomation) {
+                    Label("Start", systemImage: "play.fill")
+                }
+                .buttonStyle(.borderedProminent)
+                .disabled(targetURL.isEmpty || isAutomating)
+            }
+            .padding(.horizontal)
+
+            // Placeholder content
+            VStack(spacing: 16) {
+                Image(systemName: "globe")
+                    .font(.system(size: 64))
+                    .foregroundColor(.secondary)
+
+                Text("Browser Automation")
+                    .font(.title2)
+                    .fontWeight(.semibold)
+
+                Text("This feature will enable automated web interactions,\nform filling, and data extraction.")
+                    .multilineTextAlignment(.center)
+                    .foregroundColor(.secondary)
+
+                Text("Coming in Phase 3")
+                    .font(.caption)
+                    .padding(.horizontal, 12)
+                    .padding(.vertical, 4)
+                    .background(Capsule().fill(Color.blue.opacity(0.2)))
+            }
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+
+            Spacer()
+        }
+        .background(Color(NSColor.windowBackgroundColor))
+    }
+
+    private func startAutomation() {
+        isAutomating = true
+        // Placeholder - would implement actual automation
     }
 }
 

@@ -2,7 +2,7 @@ import Foundation
 
 // MARK: - Agent Type
 
-enum AgentType: String, Codable, CaseIterable, Identifiable {
+enum AgentType: String, Codable, CaseIterable, Identifiable, Hashable {
     case lead = "lead"
     case qa = "qa"
     case security = "security"
@@ -351,7 +351,7 @@ extension Agent {
 
 // MARK: - Agent Activity
 
-struct AgentActivity: Identifiable, Codable {
+struct AgentActivity: Identifiable, Codable, Hashable {
     let id: UUID
     let agentType: AgentType
     let projectId: UUID

@@ -34,6 +34,7 @@ class DatabaseService: ObservableObject {
 
     @Published var isConnected: Bool = false
     @Published var lastError: DatabaseError?
+    @Published var recentActivities: [AgentActivity] = []
 
     private init() {
         // Get the application support directory
@@ -414,11 +415,11 @@ class DatabaseService: ObservableObject {
         sqlite3_step(stmt)
     }
 
-    func loadRecentActivities(limit: Int = 50) -> [AgentActivity] {
+    func loadRecentActivities(limit: Int = 50) {
         let sql = "SELECT id, agent_type, project_id, action, details, timestamp FROM agent_activities ORDER BY timestamp DESC LIMIT ?"
 
         var stmt: OpaquePointer?
-        guard sqlite3_prepare_v2(db, sql, -1, &stmt, nil) == SQLITE_OK else { return [] }
+        guard sqlite3_prepare_v2(db, sql, -1, &stmt, nil) == SQLITE_OK else { return }
         defer { sqlite3_finalize(stmt) }
 
         sqlite3_bind_int(stmt, 1, Int32(limit))
@@ -448,7 +449,7 @@ class DatabaseService: ObservableObject {
             ))
         }
 
-        return activities
+        recentActivities = activities
     }
 
     // MARK: - Logging

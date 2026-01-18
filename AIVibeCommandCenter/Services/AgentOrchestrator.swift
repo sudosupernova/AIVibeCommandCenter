@@ -324,7 +324,8 @@ class AgentOrchestrator: ObservableObject {
     }
 
     func loadRecentActivities() async {
-        recentActivities = database.loadRecentActivities(limit: 50)
+        database.loadRecentActivities(limit: 50)
+        recentActivities = database.recentActivities
     }
 
     // MARK: - Statistics

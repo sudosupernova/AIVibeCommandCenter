@@ -6,9 +6,11 @@ enum NavigationItem: String, CaseIterable, Identifiable {
     case dashboard = "Dashboard"
     case projects = "Projects"
     case agents = "Agents"
+    case organization = "Organization"
     case notes = "Notes"
     case commands = "Commands"
     case homebrew = "Homebrew"
+    case browser = "Browser"
     case settings = "Settings"
 
     var id: String { rawValue }
@@ -18,9 +20,11 @@ enum NavigationItem: String, CaseIterable, Identifiable {
         case .dashboard: return "square.grid.2x2.fill"
         case .projects: return "folder.fill"
         case .agents: return "person.3.fill"
+        case .organization: return "building.2.fill"
         case .notes: return "note.text"
         case .commands: return "terminal.fill"
         case .homebrew: return "shippingbox.fill"
+        case .browser: return "globe.badge.chevron.backward"
         case .settings: return "gearshape.fill"
         }
     }
@@ -30,9 +34,11 @@ enum NavigationItem: String, CaseIterable, Identifiable {
         case .dashboard: return .blue
         case .projects: return .purple
         case .agents: return .orange
+        case .organization: return .cyan
         case .notes: return .green
         case .commands: return .indigo
         case .homebrew: return .brown
+        case .browser: return .teal
         case .settings: return .gray
         }
     }
@@ -55,7 +61,7 @@ struct SidebarView: View {
             ScrollView {
                 VStack(spacing: 4) {
                     // Main Navigation
-                    ForEach([NavigationItem.dashboard, .projects, .agents, .notes]) { item in
+                    ForEach([NavigationItem.dashboard, .projects, .agents, .organization, .notes]) { item in
                         NavigationItemRow(
                             item: item,
                             isSelected: selectedItem == item,
@@ -71,7 +77,7 @@ struct SidebarView: View {
                     // Tools Section
                     sectionHeader("Tools")
 
-                    ForEach([NavigationItem.commands, .homebrew]) { item in
+                    ForEach([NavigationItem.commands, .homebrew, .browser]) { item in
                         NavigationItemRow(
                             item: item,
                             isSelected: selectedItem == item
