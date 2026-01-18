@@ -28,6 +28,16 @@ struct PackageRowView: View {
 
             Spacer()
 
+            // Link button
+            Button(action: openPackageURL) {
+                Image(systemName: "safari")
+                    .font(.system(size: 12))
+                    .foregroundColor(.secondary)
+            }
+            .buttonStyle(.plain)
+            .opacity(isHovering ? 1 : 0)
+            .help("View on formulae.brew.sh")
+
             // Copy button
             Button(action: copyPackageName) {
                 Image(systemName: showCopied ? "checkmark" : "doc.on.doc")
@@ -63,6 +73,13 @@ struct PackageRowView: View {
             withAnimation {
                 showCopied = false
             }
+        }
+    }
+
+    private func openPackageURL() {
+        let urlString = "https://formulae.brew.sh/formula/\(package.name)"
+        if let url = URL(string: urlString) {
+            NSWorkspace.shared.open(url)
         }
     }
 }
